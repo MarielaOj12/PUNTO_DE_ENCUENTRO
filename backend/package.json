@@ -1,0 +1,30 @@
+{
+  "name": "punto-de-encuentro-api",
+  "version": "2.0.0",
+  "private": true,
+  "description": "API Node.js, MariaDB/MySQL y asistente Ollama para Punto de Encuentro",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "admin:create": "node scripts/create-admin.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/app.js && node --check src/controllers/chat.controller.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "mysql2": "^3.12.0"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "note": "Mejora visual y reescalado; NO equivale a detalle nativo 4K u 8K",
+  "photos": [
+    {
+      "file": "ambiente.webp",
+      "original": "665x645",
+      "enhanced": "1330x1290"
+    },
+    {
+      "file": "brindis.webp",
+      "original": "654x660",
+      "enhanced": "1308x1320"
+    },
+    {
+      "file": "carta-fotografiada-bebidas.webp",
+      "original": "703x975",
+      "enhanced": "1124x1560"
+    },
+    {
+      "file": "carta-fotografiada-platos.webp",
+      "original": "738x542",
+      "enhanced": "1180x867"
+    },
+    {
+      "file": "charque-compartir.webp",
+      "original": "677x550",
+      "enhanced": "1354x1100"
+    },
+    {
+      "file": "charque-mesa.webp",
+      "original": "749x597",
+      "enhanced": "1498x1194"
+    },
+    {
+      "file": "charque-plato.webp",
+      "original": "753x602",
+      "enhanced": "1506x1204"
+    },
+    {
+      "file": "charque-portada.webp",
+      "original": "665x885",
+      "enhanced": "1330x1770"
+    },
+    {
+      "file": "charque-tradicion.webp",
+      "original": "750x595",
+      "enhanced": "1500x1190"
+    },
+    {
+      "file": "chorellana-carta.webp",
+      "original": "675x309",
+      "enhanced": "1350x618"
+    },
+    {
+      "file": "comedor-vivo.webp",
+      "original": "663x615",
+      "enhanced": "1326x1230"
+    },
+    {
+      "file": "comedor.webp",
+      "original": "663x660",
+      "enhanced": "1326x1320"
+    },
+    {
+      "file": "comensales.webp",
+      "original": "900x588",
+      "enhanced": "1800x1176"
+    },
+    {
+      "file": "compartiendo.webp",
+      "original": "665x595",
+      "enhanced": "1330x1190"
+    },
+    {
+      "file": "detalle-mesa.webp",
+      "original": "657x585",
+      "enhanced": "1314x1170"
+    },
+    {
+      "file": "entrada.webp",
+      "original": "663x605",
+      "enhanced": "1326x1210"
+    },
+    {
+      "file": "fachada.webp",
+      "original": "862x592",
+      "enhanced": "1724x1184"
+    },
+    {
+      "file": "fuente-jardin.webp",
+      "original": "864x597",
+      "enhanced": "1728x1194"
+    },
+    {
+      "file": "jardin-patio.webp",
+      "original": "872x587",
+      "enhanced": "1744x1174"
+    },
+    {
+      "file": "lengua-romana-carta.webp",
+      "original": "672x297",
+      "enhanced": "1344x594"
+    },
+    {
+      "file": "letrero.webp",
+      "original": "659x640",
+      "enhanced": "1318x1280"
+    },
+    {
+      "file": "lomo-montado-carta.webp",
+      "original": "558x312",
+      "enhanced": "1116x624"
+    },
+    {
+      "file": "milanesa-lomo-carta.webp",
+      "original": "540x330",
+      "enhanced": "1080x660"
+    },
+    {
+      "file": "momentos.webp",
+      "original": "668x605",
+      "enhanced": "1336x1210"
+    },
+    {
+      "file": "parrilla-sabor.webp",
+      "original": "665x650",
+      "enhanced": "1330x1300"
+    },
+    {
+      "file": "parrilla.webp",
+      "original": "665x600",
+      "enhanced": "1330x1200"
+    },
+    {
+      "file": "picante-lengua.webp",
+      "original": "666x605",
+      "enhanced": "1332x1210"
+    },
+    {
+      "file": "pique-macho-2.webp",
+      "original": "670x630",
+      "enhanced": "1340x1260"
+    },
+    {
+      "file": "pique-macho-3.webp",
+      "original": "666x710",
+      "enhanced": "1332x1420"
+    },
+    {
+      "file": "pique-macho.webp",
+      "original": "752x611",
+      "enhanced": "1504x1222"
+    },
+    {
+      "file": "plato-21.webp",
+      "original": "663x615",
+      "enhanced": "1326x1230"
+    },
+    {
+      "file": "plato-25.webp",
+      "original": "663x590",
+      "enhanced": "1326x1180"
+    },
+    {
+      "file": "plato-37.webp",
+      "original": "663x675",
+      "enhanced": "1326x1350"
+    },
+    {
+      "file": "plato-4.webp",
+      "original": "663x570",
+      "enhanced": "1326x1140"
+    },
+    {
+      "file": "plato-53.webp",
+      "original": "668x620",
+      "enhanced": "1336x1240"
+    },
+    {
+      "file": "plato-56.webp",
+      "original": "663x515",
+      "enhanced": "1326x1030"
+    },
+    {
+      "file": "plato-casero.webp",
+      "original": "755x597",
+      "enhanced": "1510x1194"
+    },
+    {
+      "file": "plato-de-casa.webp",
+      "original": "659x645",
+      "enhanced": "1318x1290"
+    },
+    {
+      "file": "plato-familiar.webp",
+      "original": "665x1325",
+      "enhanced": "1330x2650"
+    },
+    {
+      "file": "plato-tradicional.webp",
+      "original": "665x722",
+      "enhanced": "1330x1444"
+    },
+    {
+      "file": "sabor-cbba.webp",
+      "original": "666x686",
+      "enhanced": "1332x1372"
+    },
+    {
+      "file": "sabor-recuerdo.webp",
+      "original": "658x590",
+      "enhanced": "1316x1180"
+    },
+    {
+      "file": "salon-2.webp",
+      "original": "882x590",
+      "enhanced": "1764x1180"
+    },
+    {
+      "file": "salon-familia.webp",
+      "original": "872x586",
+      "enhanced": "1744x1172"
+    },
+    {
+      "file": "salon.webp",
+      "original": "878x586",
+      "enhanced": "1756x1172"
+    },
+    {
+      "file": "silpancho-carta.webp",
+      "original": "675x327",
+      "enhanced": "1350x654"
+    },
+    {
+      "file": "sopa-mani-carta.webp",
+      "original": "678x252",
+      "enhanced": "1356x504"
+    }
+  ],
+  "hero": [
+    "charque-tradicion",
+    "charque-portada",
+    "pique-macho",
+    "fuente-jardin",
+    "salon-2"
+  ]
+}

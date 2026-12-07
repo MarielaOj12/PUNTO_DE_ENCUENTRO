@@ -1,0 +1,27 @@
+# No subir carpetas de dependencias ni datos privados
+**/node_modules/
+**/.angular/
+**/dist/
+**/.env
+**/.env.*
+!**/.env.example
+**/*.log
+**/coverage/
+**/.DS_Store
+backend/uploads/*
+!backend/uploads/.gitkeep
+# Respaldo original: conservar código, no datos sensibles
+node_modules/
+.env
+.env.*
+!.env.example
+.angular/
+dist/
+coverage/
+*.log
+*.zip
+*respaldo*
+home.antes_texto.ts
+INSTRUCCIONES.txt
+LEEME.txt
+LEEME_VOZ.txt
